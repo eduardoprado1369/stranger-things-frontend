@@ -7,8 +7,8 @@ dotenv.config();
 
 const APIup = process.env.REACT_APP_HAWKINS_URL;
 const APIdw = process.env.REACT_APP_UPSIDEDOWN_URL;
-const timeoutUp = process.env.REACT_APP_HAWKINS_TIMEOUT;
-const timeoutDw = process.env.REACT_APP_UPSIDEDOWN_TIMEOUT;
+// onst timeoutUp = process.env.REACT_APP_HAWKINS_TIMEOUT;
+// const timeoutDw = process.env.REACT_APP_UPSIDEDOWN_TIMEOUT;
 
 const getRealityClass = (hereIsTheUpsideDownWorld) => (
   hereIsTheUpsideDownWorld ? 'upside-down' : 'stranger-things'
@@ -16,12 +16,12 @@ const getRealityClass = (hereIsTheUpsideDownWorld) => (
 
 const strangerThingsConfig = {
   url: APIup,
-  timeout: timeoutUp,
+  timeout: 30000,
 };
 
 const upsideDownConfig = {
   url: APIdw,
-  timeout: timeoutDw,
+  timeout: 30000,
 };
 
 const charactersService = new CharactersService(strangerThingsConfig);
